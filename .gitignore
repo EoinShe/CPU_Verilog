@@ -1,0 +1,11 @@
+# What simulators leave when run by hand. Sigdraw keeps its own builds and
+# runs out of git itself (.sigdraw/.gitignore, sim/.gitignore); its
+# diagrams (.sdraw) and .sigdraw/sim.json are the project's, to commit.
+obj_dir/
+*.vvp
+a.out
+work/
+xsim.dir/
+.Xil/
+*.jou
+*.pb
