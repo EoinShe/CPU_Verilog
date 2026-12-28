@@ -9,3 +9,15 @@ xsim.dir/
 .Xil/
 *.jou
 *.pb
+# Verilator output
+obj_dir/
+
+# Simulation output
+*.vvp
+*.out
+*.vcd
+*.fst
+*.log
+
+# draw.io backups
+*.bkp
