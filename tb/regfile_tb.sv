@@ -79,7 +79,19 @@ $display("Time=%0t | we=%b | rd=%d | rs2=%d | wd=%d | rd2=%d",
          $time, we, rd, rs2, wd, rd2);        end
       end
     end
+@(negedge clk);
+we  = 1;
+rd  = 0;
+rs1 = 0;
+rs2 = 0;
+wd  = 32'hDEADBEEF;
 
+@(posedge clk);
+#1;
+if (rd1 !== 32'd0 || rd2 !== 32'd0)
+  $error("x0 failed: rd1=%h rd2=%h", rd1, rd2);
+else
+  $display("x0 test passed");
     $finish;
   end
 
