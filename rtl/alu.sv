@@ -11,8 +11,8 @@ module alu (
       4'd2: Y = A & B;
       4'd3: Y = A | B;
       4'd4: Y = A ^ B;
-      4'd5: Y = A >> B[4:0];
-      4'd6: Y = A << B[4:0];
+      4'd5: Y = A << B[4:0];
+      4'd6: Y = A >> B[4:0];
       4'd7: Y = $signed(A) >>> B[4:0];
       4'd8: if ($signed(A) < $signed(B)) Y = 32'd1;
  else Y = 32'd0;

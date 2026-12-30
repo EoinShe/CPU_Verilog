@@ -1,9 +1,9 @@
 class alu_transaction;
-  constraint limit{
-  a inside {10};
- // b inside {[0:32]};
-}
-  rand logic [31:0] a, b;  
+  constraint limit {
+    // a inside {[0:10]};
+    b inside {[0 : 32]};
+  }
+  rand logic [31:0] a, b;
 endclass
 
 
@@ -18,18 +18,18 @@ module ALU_tb ();
       .OP(op)
   );
 
-    alu_transaction randints;
-    
+  alu_transaction randints;
+
   initial begin
     randints = new();
-    
-    for (int i = 0; i <= 8; i++) begin
+
+    for (int i = 0; i <= 9; i++) begin
       randints.randomize();
-      a = randints.a;
-      b = randints.b;
+      a  = randints.a;
+      b  = randints.b;
       op = i;
-      $display("A=%d B=%d Y=%d, RandintsA=%d, RandintsB = %d", a, b, y, a, b);
       #15;
+      $display("A=%d B=%d Y=%d, RandintsA=%d, RandintsB = %d", a, b, y, a, b);
     end
     $finish;
   end

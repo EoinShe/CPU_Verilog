@@ -1,0 +1,1 @@
+{"version":1,"next_block_id":1,"blocks":[],"names":["clk_i","rst_ni"],"indent":{"tabs":false,"spaces":4},"layout_key":10972180766267352222,"parse_errors":[],"source":"tb/regfile_tb.sv","module":"regfile_tb","source_hash":"03b3c43a33f3a913","generator":17}
