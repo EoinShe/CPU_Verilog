@@ -21,3 +21,4 @@ obj_dir/
 
 # draw.io backups
 *.bkp
+.sigdraw/

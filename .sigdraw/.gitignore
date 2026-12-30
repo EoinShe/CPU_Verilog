@@ -1,5 +1,0 @@
-# Written by Sigdraw: builds, waveform views and folds are this machine's.
-# The diagrams (.sdraw) and sim.json are the project's, to commit.
-build/
-waves/
-editor/
